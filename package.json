@@ -1,0 +1,21 @@
+{
+  "name": "react-native-dev-middleware-repro",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "connect": "^3.7.0",
+    "react": "19.1.1",
+    "react-native": "0.82.1"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.5",
+    "@babel/preset-env": "^7.28.5",
+    "@babel/preset-flow": "^7.27.1",
+    "@types/jest": "^29.0.0",
+    "babel-jest": "^30.2.0",
+    "jest": "^29.0.0"
+  }
+}
